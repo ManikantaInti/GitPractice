@@ -9,7 +9,7 @@ import {SearchProductsAfterLogin} from '../pages/SearchProductsAfterLogin';
 import {AddReview} from '../pages/AddReview';
 import { RecommendedItems } from '../pages/RecommendedItems';
 
-
+//Product related test cases 
 
 test("View Category Products",
     {
