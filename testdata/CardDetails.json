@@ -1,7 +1,19 @@
+{
+
+"user":
+
 { 
     "cardName":"Manikanta",
     "cardNumber":"567 377 278",
     "cVVNumber":"456",
     "expiryMonth":"03",
     "expiryYear":"2026"
+},
+
+"Contactdetails":
+{
+   
+}
+
+
 }
